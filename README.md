@@ -281,6 +281,8 @@ Streetlight: ON
 ~~~
 
 ---
+**OUTPUT**
+<img width="947" height="227" alt="image" src="https://github.com/user-attachments/assets/6fbe0298-6efe-4f25-8f77-8aa26b760b8f" />
 
 ## Working
 
